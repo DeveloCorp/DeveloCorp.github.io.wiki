@@ -1,9 +1,0 @@
-#Requerimientos
-###
-fsfsfnfknvkdnvjdnvldfkdslflskd
-dskjsdfskfjksjfsfk
-fsbfdsbkjsdnfkjsdfn
-fkbfdsbfskbfks
-fnsbjfbskfbsof
-###
-faafas
